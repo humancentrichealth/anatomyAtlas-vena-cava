@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "vena_cava_system",
+  "tissue_profile": "cardiovascular",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.341,
+      0.3666,
+      0.4791
+    ],
+    "p10_srgb": [
+      0.1765,
+      0.1882,
+      0.2784
+    ],
+    "p90_srgb": [
+      0.5451,
+      0.5686,
+      0.6745
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.02,
+    "deoxyhemoglobin_fraction": 0.25,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0441,
+    "melanin_lipofuscin_fraction": 0.1823,
+    "water_collagen_scattering_fraction": 0.4771
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}
